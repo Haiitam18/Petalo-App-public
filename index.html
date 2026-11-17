@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petalo – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l’application Petalo : quelles données, pourquoi, où elles vont et combien de temps elles sont gardées.">
+<style>
+  :root {
+    --fond: #FEF6EC;
+    --texte: #1F2A22;
+    --doux: #55605A;
+    --accent: #2F6B45;
+    --trait: #E6DCCD;
+    --carte: #FFFDF9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fond: #141915;
+      --texte: #ECE7DE;
+      --doux: #A9B2AB;
+      --accent: #8CC7A0;
+      --trait: #2C342E;
+      --carte: #1B211C;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fond);
+    color: var(--texte);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.2rem; margin: 40px 0 8px; }
+  h3 { font-size: 1rem; margin: 24px 0 4px; }
+  p, li { color: var(--doux); }
+  strong { color: var(--texte); }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  .date { margin: 0 0 32px; font-size: 0.95rem; }
+  .resume {
+    background: var(--carte);
+    border: 1px solid var(--trait);
+    border-radius: 14px;
+    padding: 16px 20px;
+  }
+  .resume p { margin: 0; }
+  .table { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--trait); }
+  th { color: var(--texte); font-weight: 600; }
+  td { color: var(--doux); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--trait); font-size: 0.9rem; color: var(--doux); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Politique de confidentialité de Petalo</h1>
+<p class="date">Dernière mise à jour : 17 novembre 2026</p>
+
+<div class="resume">
+  <p><strong>En bref :</strong> Petalo ne demande aucun compte et ne connaît ni votre nom, ni votre adresse e-mail. Vos plantes et vos photos restent sur votre iPhone. La photo que vous scannez est envoyée à un service de reconnaissance des plantes, uniquement pour l’identifier. Si vous prenez un abonnement, le paiement passe par Apple et votre accès est géré par RevenueCat. Pas de publicité, pas de mesure d’audience.</p>
+</div>
+
+<h2>1. Qui est responsable de vos données</h2>
+<p>L’application Petalo est éditée par <strong>Haitam Marzouki</strong>, responsable du traitement des données décrites ici.</p>
+<p>Contact : <a href="mailto:amane.webs@gmail.com">amane.webs@gmail.com</a></p>
+
+<h2>2. Ce qui reste sur votre téléphone</h2>
+<p>Ces informations sont enregistrées uniquement dans l’espace privé de l’app sur votre iPhone. Elles ne sont envoyées à aucun serveur :</p>
+<ul>
+  <li><strong>Mes plantes</strong> : les plantes que vous ajoutez, leur date d’ajout et la date du dernier arrosage.</li>
+  <li><strong>Vos photos de plantes</strong> : la photo prise ou choisie au moment du scan est copiée dans le dossier privé de l’app. Elle n’est pas ajoutée à votre pellicule.</li>
+  <li><strong>Les fiches de soins</strong> des plantes ajoutées et la photo de chaque espèce, pour qu’elles s’ouvrent sans connexion.</li>
+  <li><strong>Vos réglages</strong> et les réponses données au démarrage de l’app (l’offre choisie, et si vous voulez un rappel avant la fin de l’essai).</li>
+  <li><strong>Les rappels</strong> (arrosage, fin d’essai) : ce sont des notifications programmées sur le téléphone lui-même. Aucune notification n’est envoyée depuis un serveur.</li>
+</ul>
+<p>Ces données restent sur votre iPhone tant que vous les gardez. Elles sont effacées quand vous retirez une plante, quand vous utilisez « Tout réinitialiser » dans les réglages, ou quand vous supprimez l’app.</p>
+
+<h2>3. Ce qui part vers un serveur, et pourquoi</h2>
+
+<h3>La photo que vous scannez</h3>
+<p>Pour reconnaître une plante, Petalo réduit la photo puis l’envoie à son serveur (hébergé chez Supabase), qui la transmet aussitôt à <strong>Plant.id</strong>, un service de reconnaissance des plantes. La photo sert uniquement à identifier la plante. Le serveur de Petalo ne la garde pas. Plant.id la traite selon sa propre politique de confidentialité (voir la partie 4).</p>
+
+<h3>Le nom d’une plante que Petalo ne connaît pas encore</h3>
+<p>Quand la plante reconnue n’a pas encore de fiche, le serveur de Petalo envoie à <strong>OpenAI</strong> le nom de la plante et les informations botaniques fournies par Plant.id, pour qu’une intelligence artificielle rédige sa fiche de soins. <strong>Votre photo n’est jamais envoyée à OpenAI</strong>, et aucune information sur vous non plus.</p>
+
+<h3>Le catalogue des fiches</h3>
+<p>Chaque fiche rédigée est gardée dans un catalogue partagé sur le serveur de Petalo, pour ne pas avoir à la rédiger une deuxième fois. Ce catalogue ne contient que des fiches de plantes : aucune photo d’utilisateur, aucune information personnelle.</p>
+
+<h3>Le compteur d’identifications</h3>
+<p>Le serveur compte le nombre total d’identifications faites chaque jour, tous utilisateurs confondus, pour respecter une limite quotidienne. Ce compteur ne contient qu’une date et un nombre. Il ne sait pas qui a fait les identifications.</p>
+
+<h3>La photo de l’espèce</h3>
+<p>La photo qui illustre une fiche vient de Plant.id. Pour l’afficher ou la télécharger, votre téléphone se connecte au serveur qui l’héberge. Comme pour toute connexion à Internet, ce serveur reçoit alors l’adresse IP de votre téléphone.</p>
+
+<h3>Les achats et l’abonnement</h3>
+<p>Si vous achetez une offre Premium, le paiement est fait par <strong>Apple</strong>, avec votre identifiant Apple. Petalo ne voit jamais vos coordonnées bancaires. Pour savoir si votre accès Premium est actif, l’app utilise <strong>RevenueCat</strong>. RevenueCat crée un identifiant anonyme pour l’app installée et garde l’historique de vos achats et de vos abonnements (produit acheté, dates, statut). Petalo ne lui transmet ni votre nom, ni votre adresse e-mail.</p>
+
+<h3>Journaux techniques</h3>
+<p>Comme tout service en ligne, le serveur de Petalo et ses prestataires enregistrent des journaux techniques (par exemple la date d’une demande, une erreur, l’adresse IP de connexion). Ils servent uniquement à faire fonctionner le service et à corriger les pannes.</p>
+
+<h2>4. Les services tiers utilisés</h2>
+<div class="table">
+<table>
+  <thead>
+    <tr><th>Service</th><th>À quoi il sert</th><th>Ce qu’il reçoit</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Supabase</strong></td>
+      <td>Héberge le serveur de Petalo, le catalogue des fiches et le compteur du jour.</td>
+      <td>La photo scannée (en transit, sans la garder), le nom des plantes, les journaux techniques.</td>
+    </tr>
+    <tr>
+      <td><strong>Plant.id</strong> (Kindwise)</td>
+      <td>Reconnaît la plante sur la photo.</td>
+      <td>La photo scannée, réduite.</td>
+    </tr>
+    <tr>
+      <td><strong>OpenAI</strong></td>
+      <td>Rédige la fiche de soins d’une plante encore inconnue.</td>
+      <td>Le nom de la plante et ses informations botaniques. Jamais votre photo.</td>
+    </tr>
+    <tr>
+      <td><strong>Apple</strong> (App Store)</td>
+      <td>Encaisse les paiements et gère les abonnements.</td>
+      <td>Les informations de votre compte Apple et de vos achats, selon la politique d’Apple.</td>
+    </tr>
+    <tr>
+      <td><strong>RevenueCat</strong></td>
+      <td>Vérifie si votre accès Premium est actif.</td>
+      <td>Un identifiant anonyme et l’historique de vos achats dans Petalo.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>Chacun de ces services a sa propre politique de confidentialité :
+<a href="https://supabase.com/privacy">Supabase</a>,
+<a href="https://www.kindwise.com/privacy-policy">Plant.id (Kindwise)</a>,
+<a href="https://openai.com/policies/privacy-policy/">OpenAI</a>,
+<a href="https://www.apple.com/legal/privacy/">Apple</a>,
+<a href="https://www.revenuecat.com/privacy">RevenueCat</a>.</p>
+<p>Certains de ces services peuvent traiter les données en dehors de l’Union européenne, notamment aux États-Unis. Ces transferts sont encadrés par les garanties prévues par le RGPD (par exemple les clauses contractuelles types de la Commission européenne).</p>
+
+<h2>5. Ce que Petalo ne fait pas</h2>
+<ul>
+  <li>Pas de compte, pas d’inscription.</li>
+  <li>Pas de publicité, pas de mesure d’audience, pas de suivi d’une app à l’autre.</li>
+  <li>Petalo ne demande pas votre position et ne connaît ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone.</li>
+  <li>Petalo ne vend ni ne loue aucune donnée.</li>
+</ul>
+
+<h2>6. Les autorisations de l’iPhone</h2>
+<ul>
+  <li><strong>Appareil photo</strong> : pour photographier une plante à identifier.</li>
+  <li><strong>Photos</strong> : pour choisir dans votre galerie la plante à identifier. Seule la photo choisie est utilisée.</li>
+  <li><strong>Notifications</strong> : pour les rappels d’arrosage et le rappel avant la fin de l’essai.</li>
+</ul>
+<p>Vous pouvez refuser ou retirer chacune de ces autorisations à tout moment dans les Réglages de l’iPhone. Sans l’appareil photo ni les photos, Petalo ne peut pas identifier de plante. Sans les notifications, l’app fonctionne mais ne vous rappelle rien.</p>
+
+<h2>7. Combien de temps les données sont gardées</h2>
+<ul>
+  <li><strong>Sur votre téléphone</strong> : tant que vous les gardez, jusqu’à ce que vous retiriez la plante, utilisiez « Tout réinitialiser » ou supprimiez l’app.</li>
+  <li><strong>La photo scannée, sur le serveur de Petalo</strong> : elle n’est pas enregistrée. Elle est seulement transmise à Plant.id.</li>
+  <li><strong>Chez Plant.id</strong> : selon la politique de conservation de Plant.id.</li>
+  <li><strong>Le catalogue des fiches</strong> : gardé tant que le service existe. Il ne contient aucune donnée personnelle.</li>
+  <li><strong>Le compteur du jour</strong> : une ligne par jour, sans donnée personnelle.</li>
+  <li><strong>Chez RevenueCat et Apple</strong> : l’historique d’achat est gardé tant qu’il est utile à la gestion de votre accès et aux obligations légales, selon leurs politiques.</li>
+  <li><strong>Journaux techniques</strong> : pour une durée limitée, fixée par les prestataires.</li>
+</ul>
+
+<h2>8. Pourquoi Petalo a le droit de traiter ces données</h2>
+<p>L’envoi de la photo et du nom de la plante est nécessaire pour vous rendre le service que vous demandez : identifier une plante et afficher ses soins. Les données d’achat sont nécessaires pour vous donner l’accès Premium que vous avez acheté. Les journaux techniques relèvent de l’intérêt légitime à faire fonctionner et à sécuriser le service.</p>
+
+<h2>9. Vos droits</h2>
+<p>Conformément au Règlement général sur la protection des données (RGPD), vous pouvez demander l’accès à vos données, leur correction ou leur effacement, vous opposer à leur traitement ou en limiter l’usage.</p>
+<p>Comme Petalo n’a pas de compte, la plupart de vos données ne sont que sur votre téléphone : vous pouvez les effacer vous-même avec « Tout réinitialiser » ou en supprimant l’app. Pour toute autre demande, écrivez à <a href="mailto:amane.webs@gmail.com">amane.webs@gmail.com</a>. Pour gérer ou annuler un abonnement, passez par les réglages de votre compte Apple.</p>
+<p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+
+<h2>10. Changements</h2>
+<p>Cette politique peut évoluer avec l’app, par exemple si un nouveau service est ajouté. La date de mise à jour en haut de la page indique la version en vigueur.</p>
+
+<footer>Petalo · Haitam Marzouki · <a href="mailto:amane.webs@gmail.com">amane.webs@gmail.com</a></footer>
+
+</main>
+</body>
+</html>
